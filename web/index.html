@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#090d16">
+  <title>Joy Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./"><span class="brand-mark">J</span><span>JOY<span class="muted">_GAME</span></span></a>
+      <div class="status"><i id="connectionDot"></i><span id="connectionText">KEYBOARD MODE</span></div>
+    </header>
+    <section class="intro">
+      <p class="eyebrow">A SMALL GAME. A REAL CONTROLLER.</p>
+      <h1>Find your <span>flow.</span></h1>
+      <p class="sub">A minimal endless runner. Steer, jump, and keep moving.</p>
+    </section>
+    <section class="game-panel">
+      <div class="game-meta"><span>RUN SESSION</span><span id="stateLabel">READY</span></div>
+      <div class="canvas-wrap"><canvas id="game" aria-label="Joy Game runner"></canvas>
+        <div class="overlay" id="startOverlay"><div class="play-icon">▶</div><h2>Ready when you are.</h2><p>Press start or use your controller.</p><button id="startButton">START RUN</button></div>
+      </div>
+      <div class="stats"><div><small>DISTANCE</small><strong id="distance">0000</strong></div><div><small>BEST RUN</small><strong id="best">0000</strong></div><div><small>STATUS</small><strong id="scoreStatus">IDLE</strong></div></div>
+    </section>
+    <section class="controls">
+      <div><p class="eyebrow">CONTROLS</p><h2>Choose how to play.</h2></div>
+      <div class="control-row">
+        <button class="pad" id="leftButton" aria-label="Steer left">←</button>
+        <button class="pad" id="rightButton" aria-label="Steer right">→</button>
+        <button class="pad jump" id="jumpButton">JUMP <span>↑</span></button>
+      </div>
+      <p class="hint">Keyboard: A / D or ← / → to steer · Space / ↑ to jump</p>
+    </section>
+    <footer>JOY_GAME <span>·</span> BUILT FOR ESP8266</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
